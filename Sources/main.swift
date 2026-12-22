@@ -5,6 +5,8 @@ struct MixletApp: App {
     // Created at launch, not on first click, so saved volumes apply right away.
     private let mixer = Mixer()
 
+    init() { Updates.shared.start() }
+
     var body: some Scene {
         MenuBarExtra("Mixlet", systemImage: "slider.vertical.3") {
             MixerView(mixer: mixer)

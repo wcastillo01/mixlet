@@ -28,6 +28,15 @@ struct MixerView: View {
                 Text(message).font(.caption).foregroundStyle(.red)
             }
 
+            if Updates.shared.isAvailable {
+                HStack {
+                    Text("Version \(Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "")")
+                        .font(.caption).foregroundStyle(.secondary)
+                    Spacer()
+                    Button("Check for Updates") { Updates.shared.checkNow() }.controlSize(.small)
+                }
+            }
+
             Divider()
             HStack {
                 Toggle("Open at login", isOn: Binding(get: { launchAtLogin }, set: setLaunchAtLogin))

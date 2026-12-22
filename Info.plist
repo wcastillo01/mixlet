@@ -15,12 +15,20 @@
 	<key>CFBundleShortVersionString</key>
 	<string>1.0</string>
 	<key>CFBundleVersion</key>
-	<string>1</string>
+	<string>1.0</string>
 	<key>LSMinimumSystemVersion</key>
 	<string>14.4</string>
 	<key>LSUIElement</key>
 	<true/>
 	<key>NSAudioCaptureUsageDescription</key>
 	<string>Mixlet needs access to app audio to change each app's volume. Nothing is recorded or saved.</string>
+	<key>SUAutomaticallyUpdate</key>
+	<true/>
+	<key>SUEnableAutomaticChecks</key>
+	<true/>
+	<key>SUFeedURL</key>
+	<string>https://github.com/wcastillo01/mixlet/releases/latest/download/appcast.xml</string>
+	<key>SUPublicEDKey</key>
+	<string>nv18oZejYPYw0Q7dfFMLFmUwYb9P/KaMbzUqoaFFFaI=</string>
 </dict>
 </plist>
