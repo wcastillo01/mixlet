@@ -1,12 +1,12 @@
 import CoreAudio
 import SwiftUI
 
-struct VolumeMixerApp: App {
+struct MixletApp: App {
     // Created at launch, not on first click, so saved volumes apply right away.
     private let mixer = Mixer()
 
     var body: some Scene {
-        MenuBarExtra("Volume Mixer", systemImage: "slider.vertical.3") {
+        MenuBarExtra("Mixlet", systemImage: "slider.vertical.3") {
             MixerView(mixer: mixer)
         }
         .menuBarExtraStyle(.window)
@@ -41,5 +41,5 @@ let arguments = CommandLine.arguments
 if arguments.count == 4, arguments[1] == "--selftest", let pid = pid_t(arguments[2]) {
     runSelfTest(pid: pid, report: arguments[3])
 } else {
-    VolumeMixerApp.main()
+    MixletApp.main()
 }

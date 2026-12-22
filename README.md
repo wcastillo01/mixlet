@@ -1,6 +1,6 @@
 # mixlet
 
-A macOS menu bar app that sets the volume of each app separately (the app is currently named "Volume Mixer").
+A macOS menu bar app that sets the volume of each app separately.
 
 - Per-app volume slider and mute, remembered between launches
 - Double-click a slider knob to jump between 100% and 0%
@@ -12,4 +12,4 @@ Requires macOS 14.4 or later. macOS asks for "System Audio Recording" permission
 
     sh build.sh
 
-The app is written to `build/Volume Mixer.app`.
+The app is written to `build/Mixlet.app`.

@@ -8,7 +8,7 @@ struct MixerView: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
             HStack {
-                Text("Volume Mixer").font(.headline)
+                Text("Mixlet").font(.headline)
                 Spacer()
                 Text(mixer.deviceName).font(.caption).foregroundStyle(.secondary).lineLimit(1)
             }
@@ -44,7 +44,7 @@ struct MixerView: View {
 
     private var permissionNotice: some View {
         VStack(alignment: .leading, spacing: 6) {
-            Text("Allow “System Audio Recording” so Volume Mixer can adjust other apps. Audio is never saved or sent anywhere.")
+            Text("Allow “System Audio Recording” so Mixlet can adjust other apps. Audio is never saved or sent anywhere.")
                 .font(.callout)
                 .fixedSize(horizontal: false, vertical: true)
             Button("Open Privacy Settings") {

@@ -70,13 +70,13 @@ final class AppTap {
 
         let description = CATapDescription(stereoMixdownOfProcesses: processes)
         description.uuid = UUID()
-        description.name = "Volume Mixer"
+        description.name = "Mixlet"
         description.isPrivate = true
         description.muteBehavior = .mutedWhenTapped
         try check(AudioHardwareCreateProcessTap(description, &tapID), "Creating the audio tap")
 
         let composition: [String: Any] = [
-            kAudioAggregateDeviceNameKey: "Volume Mixer",
+            kAudioAggregateDeviceNameKey: "Mixlet",
             kAudioAggregateDeviceUIDKey: UUID().uuidString,
             kAudioAggregateDeviceMainSubDeviceKey: deviceUID,
             kAudioAggregateDeviceIsPrivateKey: true,
